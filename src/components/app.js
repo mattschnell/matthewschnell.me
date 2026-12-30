@@ -17,18 +17,24 @@ const Welcome = (props) => {
             Hi! My name is Matt Schnell.
           </p>
           <p>
-          I am currently a senior at Dartmouth College majoring in Quantitative Social Science and Computer Science, where I can combine my interests in math, programming, and economics.
-          I am particularly fascinated by using data to answer questions, especially in sports.
-
+            I am  a first-year MBA Student at Northwestern's Kellogg School of Management studying Finance and Economics.  
+            On campus, I support Northwestern's Athletic Department, using analytics to help their teams win more, particularly as NIL continues to transform collegiate sports. 
+            Through the school's Analytical Consulting Lab, I also work with a WNBA team by leveraging spending and ticketing data to help the team better understand fan behavior.
+            I am a First-Year Director of Careers for the Sports Business Club, First-Year Director of Logistics for Kellogg Ski and Snowboard Club, and leading goalscoreer for Kellogg FC.
           </p>
           <p>
-            My proficiencies include R, SQL, and Python. I am familiar with Javascript, Java, Matlab, and Stata.
+            Prior to Kellogg, I spent four years as a strategy consultant at Oliver Wyman, helping clients across a variety of industries position themselves for future growth. I also supported the firm's Sports and Entertainment practice, developing strategic plans and supporting operations for North American professional sports leagues and organizations.
+            I am particularly fascinated by using data to answer strategic questions, especially in sports.
           </p>
           <p>
-            On campus I am Captain of the Club Soccer team, President of Dartmouth Sports Analytics club, and Programming Chair of my fraternity.
+            My proficiencies include SQL, R, and Python. I am familiar with Javascript, Java, and Stata.
           </p>
           <p>
-            Outside of school, I enjoy spending my time playing soccer, skiing, and watching University of Michigan sports.
+            I graduated from Dartmouth College with degrees in Quantitative Social Science and Computer Science. 
+            My Senior Thesis, "Facial Biases in the Evaluation of Baseball Pitchers," received High Honors.  
+          </p>
+          <p>
+            Outside of school, I enjoy spending my time cycling, running, playing soccer, and skiing. I volunteer for Achilles International, guiding runners with disabilities.
           </p>
         </div>
       </div>
